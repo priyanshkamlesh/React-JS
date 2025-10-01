@@ -1,55 +1,32 @@
-import React, { useState } from 'react'
-import Button from './components/Button';
+import {useState} from "react";
 
 const App = () => {
 
-  const [name, setName] = useState("")
-  const [pass, setPass] = useState("")
+  const [first, setfirst] = useState(0);
 
-  function Save(event) {
-    event.preventDefault();
-    console.log(name, pass);
+  const hit = 0;
+  
+  function countincrement(){
+    setfirst(first + 1 , hit + 1);
+  }
+
+  function countdecrement(){
+    setfirst(first - 1 ,hit + 1);
   }
 
 
   return (
-    <div className='p-10 flex flex-col items-center justify-center gap-6'>
-
-      <h1
-        className='p-2 w-fit text-3xl font-bold bg-fuchsia-800/20 rounded-2xl'
-      >
-        Login Page
-      </h1>
-
-      <form
-        className='p-10 flex flex-col items-center justify-center gap-6'
-      >
-        <input
-          onChange={(event) => setName(event.target.value)}
-          value={name}
-          className='cursor-pointer outline-1 rounded-xl p-2 font-semibold'
-          type="text" placeholder='Name'
-        />
-
-
-        <input
-          onChange={(event) => setPass(event.target.value)}
-          value={pass}
-          className='cursor-pointer outline-1 rounded-xl p-2 font-semibold'
-          type="password" placeholder='Password'
-        />
-      </form>
-
-      <div>
-        <button
-          type='submit'
-          onClick={Save}
-          className='bg-gray-600/30 px-5 py-2 rounded-xl cursor-pointer text-xl font-bold '
-        >
-          Submit
-        </button>
+    <>
+      <div className="flex justify-center align-middle ">
+        <div className="p-8 bg-cyan-950 mt-50 rounded-full flex gap-5 justify-center items-center">
+          <div className="h-2 w-2 animate-ping bg-amber-200  "></div>
+          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
+          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
+          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
+          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
+        </div>
       </div>
-    </div>
+    </>
   )
 }
 
