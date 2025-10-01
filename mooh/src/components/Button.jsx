@@ -1,10 +1,12 @@
 import React from 'react'
 
-const Button = ({variant , Save}) => {
+const Button = ({onClick }) => {
+
   return (
-    <div 
-    onClick={Save}
-    className='bg-gray-600/30 px-5 py-2 rounded-xl cursor-pointer text-xl font-bold '>{variant}</div>
+   <button
+          onClick={onClick}
+          className="px-10 py-3 text-2xl font-semibold rounded-full shadow-2xl bg-gradient-to-r from-amber-400 to-orange-600 text-white hover:scale-110 cursor-pointer hover:shadow-amber-500 transition-all duration-700">
+          ENTER</button>
   )
 }
 

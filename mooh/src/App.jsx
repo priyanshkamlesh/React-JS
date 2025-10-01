@@ -1,32 +1,27 @@
-import {useState} from "react";
+
+import { useState } from "react";
+import Home from "./pages/Home";
+import Loader from "./components/Loader";
 
 const App = () => {
 
-  const [first, setfirst] = useState(0);
+  const [ loading , setLoading ] = useState(false)
 
-  const hit = 0;
-  
-  function countincrement(){
-    setfirst(first + 1 , hit + 1);
+  const handleClick = () => {
+    setLoading(true);
+    setTimeout(() => setLoading(false),2000);
   }
-
-  function countdecrement(){
-    setfirst(first - 1 ,hit + 1);
-  }
-
 
   return (
-    <>
-      <div className="flex justify-center align-middle ">
-        <div className="p-8 bg-cyan-950 mt-50 rounded-full flex gap-5 justify-center items-center">
-          <div className="h-2 w-2 animate-ping bg-amber-200  "></div>
-          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
-          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
-          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
-          <div className="h-2 w-2 animate-ping bg-amber-200 "></div>
-        </div>
+    <div>
+      <div>{
+        loading ? <Loader /> : <Home 
+        handleClick = {handleClick}
+        />       
+        }
+        
       </div>
-    </>
+    </div>
   )
 }
 
