@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+.hidescroll::-webkit-scrollbar{
+    width: 100px;
+    height: 10px;
+    background-color: rgba(1, 1, 59, 0);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.hidescroll::-webkit-scrollbar-thumb{
+    background-color: rgba(255, 255, 255, 0.753);
+    border-radius: 10px;
+    border: 2px solid rgba(18, 18, 20, 0.753);
+}
