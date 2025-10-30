@@ -76,12 +76,30 @@ const Section = () => {
                                 {tv.tagline}
                             </p>
                         </div>
+
                         <div className="mt-3">
                             <h2 className="text-xl font-semibold mb-2">Overview</h2>
                             <p className="text-gray-300 leading-relaxed">
                                 {tv.overview}
                             </p>
                         </div>
+                        <div className="mt-6 bg-gray-800 p-4 rounded-lg shadow-lg flex items-center gap-4">
+                            <span className="font-semibold text-gray-200">
+                                Want to upload this project to your GitHub account?
+                            </span>
+                            <a
+                                href="https://github.com/new"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-[#24292F] text-white px-4 py-2 rounded hover:bg-[#333] transition"
+                            >
+                                Create New Repo on GitHub
+                            </a>
+                        </div>
+                        {/* 
+                            You can customize and use the above section or remove it
+                            when you are done!
+                        */}
                     </div>
                 </div>
             </div>
